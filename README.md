@@ -129,5 +129,7 @@ pip install pillow numpy
 | 77 | What If You Wore Your Shirt Inside Out All Day | 14.3 s | Extra Life |
 | 78 | What If You Had to Stay Awake on a Long Car Ride | 13.8 s | Sneak Mode |
 | 79 | What If Your Straw Kept Floating Up | 13.8 s | Extra Life |
+| 80 | What If Your Alarm Went Off in Class | 15.2 s | Sneak Mode |
+| 81 | What If You Tried to Peel a Sticker Off in One Piece | 16.8 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
