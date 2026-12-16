@@ -45,3 +45,15 @@ pip install pillow numpy
 - Music: Sneak Mode or Extra Life (synthesized, no ElevenLabs music), ducked under the punchline.
 - Every export: final mp4 with the centered blurred border (foreground 864x1536 at overlay=(W-w)/2:(H-h)/2), plus a video-only file, an audio file, and narration/music stems.
 - No romance. No "send this to your friend".
+
+## Finished episodes (in `finished/<ep>/`: final mp4, video only, mix audio, voice only, music only)
+
+| # | episode | length | music |
+|---|---|---|---|
+| 1 | What If You Started the Project Early | 22.1 s | Sneak Mode |
+| 2 | What If Four Friends Picked a Place to Eat | 22.4 s | Extra Life |
+| 3 | What If Your Phone Hit 1 Percent | 19.0 s | Extra Life |
+| 4 | What If Your Teacher Said Pop Quiz | 25.9 s | Sneak Mode |
+| 5 | What If You Faked Being Sick | 20.3 s | Sneak Mode |
+
+Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
