@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+keys.env
+*.env
+check.jpg

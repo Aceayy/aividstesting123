@@ -1,0 +1,47 @@
+# 2D cartoon Shorts (Pillow + NumPy + FFmpeg)
+
+Everything needed to make the "What if..." 2D cartoon Shorts, so the work can run from any computer or a cloud box.
+No keys are stored here.
+
+## Folders
+
+| path | what |
+|---|---|
+| `original/never-turned-in/` | first cartoon: `cartoon.py` (drawing helpers, scenes), `sync.py` (voice sync), `music.py` (Sneak Mode mix), Liam narration |
+| `original/group-project/` | second cartoon (best approved example): `short.py`, `choices.py` (synth music), `score.py`, Liam narration |
+| `original/group-project/choices/` | approved music previews: `2 - Sneak Mode.wav` (mischievous/deadpan), `4 - Extra Life.wav` (fast/chaotic) |
+| `original/CLAUDE_2D_VIDEO_HANDOFF.md` | full description of the method, style and checks |
+| `original/AGENTS.md` | owner's publishing rules (no keys inside) |
+| `kit/kit.py` | shared kit: helpers + actor from short.py, camera cuts, extra cast (Leo, Mom), props, Sneak Mode / Extra Life synth for any length, `render()` with the centered blurred Reel border |
+| `kit/sets.py` | reusable sets: bedroom, classroom, desk, calendar, clock, counter badge, title pop |
+| `kit/fonts/` | free look-alike fonts (Anton for Impact, Comic Neue for Comic Sans, Liberation Sans for Arial). On Windows the real fonts in C:/Windows/Fonts are used first |
+| `episodes/<ep>/` | each new episode: `script.txt` (exact narration text with tags) and `Liam.mp3` (the one ElevenLabs take). Episode code and finished videos go here too |
+| `finished/` | finished videos |
+
+## The five new episodes (narration already generated, one take each)
+
+1. `ep1_start_early`  - "I'll start the project early" (counter: days left)
+2. `ep2_group_chat`   - four friends can't pick food, 3 AM (counter: clock / poll votes)
+3. `ep3_one_percent`  - phone at 1% (counter: battery)
+4. `ep4_pop_quiz`     - five stages of panic (counter: stage 1-5)
+5. `ep5_fake_sick`    - fake sick day (counter: thermometer)
+
+Voice: ElevenLabs "Liam - Energetic, Social Media Creator" (TX3LPaxmHKxFdv7VOQHJ), eleven_v4, sped up 1.15x at mix time.
+
+## Requirements
+
+Python 3 with Pillow and NumPy, plus ffmpeg and ffprobe on the PATH.
+
+```
+pip install pillow numpy
+```
+
+## House style (short)
+
+- Vertical 1080x1920, 24 fps, logical 540x960 canvas with K=2.
+- Bright colours, thick dark outlines, characters always moving (arms, gaze, blinks, reactions).
+- No shot over 2.2 s; `kit.render()` refuses to render if one is longer.
+- A changing counter on screen from second 0, the premise caption in the first 2 s, a close moving first frame.
+- Music: Sneak Mode or Extra Life (synthesized, no ElevenLabs music), ducked under the punchline.
+- Every export: final mp4 with the centered blurred border (foreground 864x1536 at overlay=(W-w)/2:(H-h)/2), plus a video-only file, an audio file, and narration/music stems.
+- No romance. No "send this to your friend".
