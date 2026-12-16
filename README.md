@@ -77,5 +77,7 @@ pip install pillow numpy
 | 25 | What If You Made a Cool Entrance on the First Day | 12.0 s | Extra Life |
 | 26 | What If There Was One Slice of Pizza Left | 14.4 s | Sneak Mode |
 | 27 | What If Your Little Brother Borrowed Your Phone | 15.3 s | Extra Life |
+| 28 | What If You Got the Giggles During a Silent Test | 17.1 s | Sneak Mode |
+| 29 | What If You Stepped on a LEGO at Night | 16.0 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
