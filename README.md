@@ -85,5 +85,7 @@ pip install pillow numpy
 | 33 | What If Your Charger Was Just Out of Reach | 15.8 s | Extra Life |
 | 34 | What If You Said Goodbye Then Walked the Same Way | 15.9 s | Sneak Mode |
 | 35 | What If Your Family Said Were Leaving at a Party | 17.2 s | Extra Life |
+| 36 | What If You Tried to Take a Picture of the Moon | 14.3 s | Sneak Mode |
+| 37 | What If You Forgot Why You Walked Into a Room | 14.9 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
