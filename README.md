@@ -203,3 +203,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 144 | What If You Fell Asleep on the Bus Ride Home | 14.6 s | Sneak Mode |
 | 145 | What If You Threw a Paper Airplane in Class | 14.3 s | Extra Life |
 | 146 | What If Your Little Brother Shook Your Soda | 15.2 s | Sneak Mode |
+| 147 | What If You Got Stuck Halfway Across the Monkey Bars | 14.3 s | Extra Life |
