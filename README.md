@@ -107,5 +107,7 @@ pip install pillow numpy
 | 55 | What If Your Sneeze Disappeared | 14.8 s | Extra Life |
 | 56 | What If You Had to Wait for Your Pizza to Cool | 14.7 s | Sneak Mode |
 | 57 | What If Your Little Brother Found the Bubble Wrap | 12.8 s | Extra Life |
+| 58 | What If You Had to Remember a Phone Number | 13.5 s | Sneak Mode |
+| 59 | What If Your Shoelace Came Untied in a Race | 13.7 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
