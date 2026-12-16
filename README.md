@@ -215,3 +215,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 156 | What If You Had to Get a Shot at the Doctor | 13.9 s | Sneak Mode |
 | 157 | What If You Flew a Kite on the Windiest Day of the Year | 13.2 s | Extra Life |
 | 158 | What If You Couldn't Stop Laughing in the Library | 13.3 s | Sneak Mode |
+| 159 | What If You Built the Biggest Pillow Fort Ever | 13.0 s | Extra Life |
