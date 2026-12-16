@@ -1,0 +1,13 @@
+ESTIMATED (no voice yet)
+What if you were the last one left in dodgeball? 0.10-2.80
+Your whole team is out. 3.30-4.65
+Six kids on the other side. 4.85-6.47
+They all throw at once. 6.67-8.02
+You duck. 8.22-8.76
+You jump. 8.96-9.50
+You spin. 9.70-10.24
+You catch one. 10.44-11.25
+Your whole team runs back in. 11.45-13.07
+Then a ball bonks you on the head. 13.27-15.43
+You're out. 15.63-16.17
+dur 16.37
