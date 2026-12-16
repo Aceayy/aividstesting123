@@ -55,5 +55,6 @@ pip install pillow numpy
 | 3 | What If Your Phone Hit 1 Percent | 19.0 s | Extra Life |
 | 4 | What If Your Teacher Said Pop Quiz | 25.9 s | Sneak Mode |
 | 5 | What If You Faked Being Sick | 20.3 s | Sneak Mode |
+| 6 | What If You Rested Your Eyes for 5 Minutes | 18.0 s | Sneak Mode |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
