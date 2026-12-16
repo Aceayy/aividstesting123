@@ -188,3 +188,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 129 | What If You Tried to Swing All the Way Around | 17.0 s | Extra Life |
 | 130 | What If You Had to Carry a Full Lunch Tray Across the Cafeteria | 16.8 s | Sneak Mode |
 | 131 | What If You Raised Your Hand and Then Forgot the Answer | 16.2 s | Extra Life |
+| 132 | What If You Tried to Sneak a Cookie Before Dinner | 15.4 s | Sneak Mode |
