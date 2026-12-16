@@ -206,3 +206,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 147 | What If You Got Stuck Halfway Across the Monkey Bars | 14.3 s | Extra Life |
 | 148 | What If You Tried to Learn How to Whistle | 14.5 s | Sneak Mode |
 | 149 | What If You Built a Sandcastle Right by the Water | 14.9 s | Extra Life |
+| 150 | What If Your Jacket Zipper Got Stuck | 16.3 s | Sneak Mode |
