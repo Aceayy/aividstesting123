@@ -1,0 +1,14 @@
+ESTIMATED (no voice yet)
+What if you had to wake your dad up from his nap? 0.10-3.34
+He said, wake me up at three. 3.84-5.73
+It's three. 5.93-6.47
+You tap his arm. 6.67-7.75
+Nothing. 7.95-8.22
+You say, Dad. 8.42-9.23
+He snores louder. 9.43-10.24
+You turn on the TV. 10.44-11.79
+He grabs the remote and turns it off. 11.99-14.15
+Still asleep. 14.35-14.89
+Then you say, I'm eating your chips. 15.09-16.98
+He's wide awake. 17.18-17.99
+dur 18.19
