@@ -119,5 +119,7 @@ pip install pillow numpy
 | 67 | What If Your Pen Ran Out of Ink During a Test | 13.2 s | Extra Life |
 | 68 | What If Your Sock Slid Off Inside Your Shoe | 13.5 s | Sneak Mode |
 | 69 | What If You Sat on a Wet Bench | 13.0 s | Extra Life |
+| 70 | What If Your Earbuds Got Tangled | 13.3 s | Sneak Mode |
+| 71 | What If You Had to Spell a Word Out Loud in Class | 15.4 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
