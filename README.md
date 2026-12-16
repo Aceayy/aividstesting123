@@ -198,3 +198,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 139 | What If There Was a Spider on Your Ceiling at Bedtime | 15.5 s | Extra Life |
 | 140 | What If You Raced Your Little Brother to the Front Seat | 15.7 s | Sneak Mode |
 | 141 | What If It Snowed All Night but School Wasn't Canceled | 14.7 s | Extra Life |
+| 142 | What If Your Sock Had a Hole at a Friend's House | 15.3 s | Sneak Mode |
