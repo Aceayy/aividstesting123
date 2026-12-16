@@ -352,3 +352,18 @@ def render(shots, title, outdir, voice, kind, punch_n, tail=.85, test=False, she
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(vid), '-i', str(aud), '-map', '0:v', '-map', '1:a', '-c', 'copy', '-shortest', '-movflags', '+faststart',
                     '-metadata', f'title={title}', str(final)], check=True)
     print('done', final)
+
+# ---------- split screen ----------
+def grid4(n, fns, zoom=1.0, focus=(270, 480)):
+    """2x2 split screen: each fn(n) is drawn full-frame then shrunk into its quarter."""
+    global D
+    main = D._image
+    for i, fn in enumerate(fns):
+        img = Image.new('RGB', (540 * K, 960 * K), ink)
+        D = ImageDraw.Draw(img); camera(zoom, *focus); tr(); fn(n)
+        main.paste(img.resize((270 * K, 480 * K), Image.LANCZOS), ((i % 2) * 270 * K, (i // 2) * 480 * K))
+    D = ImageDraw.Draw(main); camera(); tr()
+    line([(270, -10), (270, 970)], ink, 8); line([(-10, 480), (550, 480)], ink, 8)
+def mixc(a, b, u):
+    a = [int(a[i:i + 2], 16) for i in (1, 3, 5)]; b = [int(b[i:i + 2], 16) for i in (1, 3, 5)]
+    return '#%02x%02x%02x' % tuple(round(lerp(x, y, clamp(u))) for x, y in zip(a, b))
