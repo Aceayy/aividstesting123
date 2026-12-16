@@ -1,0 +1,15 @@
+ESTIMATED (no voice yet)
+What if a little kid pressed every button in the elevator? 0.10-3.07
+You're late. 3.57-4.11
+You jump in. 4.31-5.12
+A little kid walks in after you. 5.32-7.21
+He presses every single button. 7.41-8.76
+Floor two. 8.96-9.50
+Floor three. 9.70-10.24
+Floor four. 10.44-10.98
+You take the stairs instead. 11.18-12.53
+You run up ten floors. 12.73-14.08
+You get to the top all sweaty. 14.28-16.17
+The elevator opens. 16.37-17.18
+The kid waves at you. 17.38-18.73
+dur 18.93
