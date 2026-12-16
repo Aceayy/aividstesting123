@@ -81,5 +81,7 @@ pip install pillow numpy
 | 29 | What If You Stepped on a LEGO at Night | 16.0 s | Extra Life |
 | 30 | What If You Saw Your Teacher at the Grocery Store | 16.2 s | Sneak Mode |
 | 31 | What If You Carried All the Groceries in One Trip | 14.9 s | Extra Life |
+| 32 | What If the Wi-Fi Went Out for Five Minutes | 16.8 s | Sneak Mode |
+| 33 | What If Your Charger Was Just Out of Reach | 15.8 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
