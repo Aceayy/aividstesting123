@@ -176,3 +176,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 117 | What If the Dentist Asked You Questions with His Hands in Your Mouth | 17.2 s | Extra Life |
 | 118 | What If Every Step You Took Made the Floor Creak | 16.8 s | Sneak Mode |
 | 119 | What If You Asked for Just a Little Off the Top | 16.8 s | Extra Life |
+| 120 | What If You Had to Use the Bathroom in the Middle of a Movie | 18.7 s | Sneak Mode |
