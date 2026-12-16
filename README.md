@@ -97,5 +97,7 @@ pip install pillow numpy
 | 45 | What If You Had to Blow Up All the Balloons | 16.2 s | Extra Life |
 | 46 | What If You Had to Find the End of the Tape | 14.9 s | Sneak Mode |
 | 47 | What If Your Phone Fell on Your Face in Bed | 14.4 s | Extra Life |
+| 48 | What If You Had to Plug In a USB | 13.1 s | Sneak Mode |
+| 49 | What If You Walked Barefoot on Hot Sand | 14.1 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
