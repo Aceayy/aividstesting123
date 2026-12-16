@@ -153,5 +153,7 @@ pip install pillow numpy
 | 101 | What If Your Mom Said Clean Your Room in Five Minutes | 17.3 s | Extra Life |
 | 102 | What If You Had a Staring Contest with Your Little Brother | 18.3 s | Sneak Mode |
 | 103 | What If Your Dog Actually Ate Your Homework | 16.5 s | Extra Life |
+| 104 | What If You Found the Perfect Hide and Seek Spot | 18.2 s | Sneak Mode |
+| 105 | What If Your Ball Got Stuck in a Tree | 17.1 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
