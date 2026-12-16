@@ -73,5 +73,7 @@ pip install pillow numpy
 | 21 | What If Your Teacher Said Ill Wait | 15.5 s | Sneak Mode |
 | 22 | What If Your Mom Said Ill Just Be Five Minutes | 12.8 s | Extra Life |
 | 23 | What If the Teacher Called on You and You Werent Listening | 14.1 s | Sneak Mode |
+| 24 | What If You Texted the Family Group Chat by Mistake | 15.6 s | Sneak Mode |
+| 25 | What If You Made a Cool Entrance on the First Day | 12.0 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
