@@ -190,3 +190,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 131 | What If You Raised Your Hand and Then Forgot the Answer | 16.2 s | Extra Life |
 | 132 | What If You Tried to Sneak a Cookie Before Dinner | 15.4 s | Sneak Mode |
 | 133 | What If You Had to Wake Your Dad Up from His Nap | 16.8 s | Extra Life |
+| 134 | What If You Got a Splinter and Your Mom Found Out | 16.4 s | Sneak Mode |
