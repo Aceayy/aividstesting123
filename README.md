@@ -185,3 +185,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 126 | What If You Walked Off with the Wrong Cart at the Store | 17.8 s | Sneak Mode |
 | 127 | What If Your Eraser Ripped a Hole in Your Homework | 17.3 s | Extra Life |
 | 128 | What If You Got Stuck Behind Slow Walkers in the Hallway | 17.3 s | Sneak Mode |
+| 129 | What If You Tried to Swing All the Way Around | 17.0 s | Extra Life |
