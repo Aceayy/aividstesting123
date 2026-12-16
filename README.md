@@ -125,5 +125,7 @@ pip install pillow numpy
 | 73 | What If a Song Got Stuck in Your Head | 13.7 s | Extra Life |
 | 74 | What If You Called Your Teacher Mom | 11.6 s | Sneak Mode |
 | 75 | What If You Thought There Was One More Stair | 13.2 s | Extra Life |
+| 76 | What If You Forgot Your Locker Combination | 13.0 s | Sneak Mode |
+| 77 | What If You Wore Your Shirt Inside Out All Day | 14.3 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
