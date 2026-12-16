@@ -141,5 +141,7 @@ pip install pillow numpy
 | 89 | What If a Fly Got Into Your Room | 15.0 s | Extra Life |
 | 90 | What If You Had to Open a Toy in Plastic Packaging | 15.1 s | Sneak Mode |
 | 91 | What If You Waited in Line for the Best Ride | 18.4 s | Extra Life |
+| 92 | What If Your Hoodie String Got Pulled Out | 17.3 s | Sneak Mode |
+| 93 | What If You Had to Catch a Bus That Was Already Leaving | 15.5 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
