@@ -151,5 +151,7 @@ pip install pillow numpy
 | 99 | What If You Said No to Wearing a Jacket | 17.4 s | Extra Life |
 | 100 | What If You Lost Your Phone While Holding It | 16.7 s | Sneak Mode |
 | 101 | What If Your Mom Said Clean Your Room in Five Minutes | 17.3 s | Extra Life |
+| 102 | What If You Had a Staring Contest with Your Little Brother | 18.3 s | Sneak Mode |
+| 103 | What If Your Dog Actually Ate Your Homework | 16.5 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
