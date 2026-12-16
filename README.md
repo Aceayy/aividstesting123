@@ -218,3 +218,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 159 | What If You Built the Biggest Pillow Fort Ever | 13.0 s | Extra Life |
 | 160 | What If You Forgot Your Song at the Piano Recital | 12.6 s | Sneak Mode |
 | 161 | What If You Went Down the Tallest Water Slide in the Park | 12.9 s | Extra Life |
+| 162 | What If You Poured a Giant Bowl of Cereal and There Was No Milk | 14.5 s | Sneak Mode |
