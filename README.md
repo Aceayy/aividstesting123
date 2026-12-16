@@ -147,5 +147,7 @@ pip install pillow numpy
 | 95 | What If Your Ice Cream Started Melting Down the Cone | 15.5 s | Extra Life |
 | 96 | What If You Stepped in a Puddle with Socks On | 16.8 s | Sneak Mode |
 | 97 | What If You Opened the Fridge Looking for a Snack | 17.9 s | Extra Life |
+| 98 | What If You Stepped on Gum with Your New Shoes | 18.5 s | Sneak Mode |
+| 99 | What If You Said No to Wearing a Jacket | 17.4 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
