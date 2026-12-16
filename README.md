@@ -109,5 +109,7 @@ pip install pillow numpy
 | 57 | What If Your Little Brother Found the Bubble Wrap | 12.8 s | Extra Life |
 | 58 | What If You Had to Remember a Phone Number | 13.5 s | Sneak Mode |
 | 59 | What If Your Shoelace Came Untied in a Race | 13.7 s | Extra Life |
+| 60 | What If You Lost the TV Remote | 12.5 s | Sneak Mode |
+| 61 | What If the Ketchup Wouldn't Come Out | 12.7 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
