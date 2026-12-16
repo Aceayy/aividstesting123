@@ -93,5 +93,7 @@ pip install pillow numpy
 | 41 | What If Your Little Brother Copied Everything You Said | 16.9 s | Sneak Mode |
 | 42 | What If Your Stomach Growled During a Silent Test | 17.3 s | Sneak Mode |
 | 43 | What If You Ate Ice Cream Way Too Fast | 17.9 s | Extra Life |
+| 44 | What If Your Sweater Got Stuck on Your Head | 14.9 s | Sneak Mode |
+| 45 | What If You Had to Blow Up All the Balloons | 16.2 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
