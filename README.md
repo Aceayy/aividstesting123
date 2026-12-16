@@ -135,5 +135,7 @@ pip install pillow numpy
 | 83 | What If Your Mom Called You by Every Name but Yours | 14.6 s | Extra Life |
 | 84 | What If You Had to Sleep the Night Before a Big Trip | 19.0 s | Sneak Mode |
 | 85 | What If Your Hand Got Stuck in a Chip Can | 15.0 s | Extra Life |
+| 86 | What If Your Pillow Got Too Warm at Night | 18.0 s | Sneak Mode |
+| 87 | What If You Went to an All You Can Eat Buffet | 16.0 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
