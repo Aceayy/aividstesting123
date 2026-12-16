@@ -91,5 +91,7 @@ pip install pillow numpy
 | 39 | What If You Tried to Cut Your Own Bangs | 14.6 s | Extra Life |
 | 40 | What If You Had to Fold a Fitted Sheet | 14.8 s | Extra Life |
 | 41 | What If Your Little Brother Copied Everything You Said | 16.9 s | Sneak Mode |
+| 42 | What If Your Stomach Growled During a Silent Test | 17.3 s | Sneak Mode |
+| 43 | What If You Ate Ice Cream Way Too Fast | 17.9 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
