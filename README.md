@@ -127,5 +127,7 @@ pip install pillow numpy
 | 75 | What If You Thought There Was One More Stair | 13.2 s | Extra Life |
 | 76 | What If You Forgot Your Locker Combination | 13.0 s | Sneak Mode |
 | 77 | What If You Wore Your Shirt Inside Out All Day | 14.3 s | Extra Life |
+| 78 | What If You Had to Stay Awake on a Long Car Ride | 13.8 s | Sneak Mode |
+| 79 | What If Your Straw Kept Floating Up | 13.8 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
