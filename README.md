@@ -117,5 +117,7 @@ pip install pillow numpy
 | 65 | What If the Wifi Went Out During Your Game | 13.5 s | Extra Life |
 | 66 | What If You Held the Door for Someone Way Too Far Away | 13.0 s | Sneak Mode |
 | 67 | What If Your Pen Ran Out of Ink During a Test | 13.2 s | Extra Life |
+| 68 | What If Your Sock Slid Off Inside Your Shoe | 13.5 s | Sneak Mode |
+| 69 | What If You Sat on a Wet Bench | 13.0 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
