@@ -187,3 +187,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 128 | What If You Got Stuck Behind Slow Walkers in the Hallway | 17.3 s | Sneak Mode |
 | 129 | What If You Tried to Swing All the Way Around | 17.0 s | Extra Life |
 | 130 | What If You Had to Carry a Full Lunch Tray Across the Cafeteria | 16.8 s | Sneak Mode |
+| 131 | What If You Raised Your Hand and Then Forgot the Answer | 16.2 s | Extra Life |
