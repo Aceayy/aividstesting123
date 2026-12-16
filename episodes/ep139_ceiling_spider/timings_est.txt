@@ -1,0 +1,13 @@
+ESTIMATED (no voice yet)
+What if there was a spider on your ceiling at bedtime? 0.10-3.07
+It's right above your bed. 3.57-4.92
+You grab a shoe. 5.12-6.20
+You throw it. 6.40-7.21
+You miss. 7.41-7.95
+Now the spider is gone. 8.15-9.50
+Where did it go? 9.70-10.78
+You check the wall. 10.98-12.06
+You check the floor. 12.26-13.34
+You check your pillow. 13.54-14.62
+Tonight you sleep on the couch. 14.82-16.44
+dur 16.64

@@ -195,3 +195,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 136 | What If You Pushed a Door That Said Pull | 14.4 s | Sneak Mode |
 | 137 | What If You Tried to Ride Your Bike with No Hands | 15.7 s | Extra Life |
 | 138 | What If You Had to Get a Bad Test Signed by Your Mom | 15.0 s | Sneak Mode |
+| 139 | What If There Was a Spider on Your Ceiling at Bedtime | 15.5 s | Extra Life |
