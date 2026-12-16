@@ -113,5 +113,7 @@ pip install pillow numpy
 | 61 | What If the Ketchup Wouldn't Come Out | 12.7 s | Extra Life |
 | 62 | What If Your Foot Fell Asleep | 13.0 s | Sneak Mode |
 | 63 | What If the Vending Machine Ate Your Money | 12.3 s | Extra Life |
+| 64 | What If You Got Brain Freeze | 12.1 s | Sneak Mode |
+| 65 | What If the Wifi Went Out During Your Game | 13.5 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
