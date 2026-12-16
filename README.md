@@ -95,5 +95,7 @@ pip install pillow numpy
 | 43 | What If You Ate Ice Cream Way Too Fast | 17.9 s | Extra Life |
 | 44 | What If Your Sweater Got Stuck on Your Head | 14.9 s | Sneak Mode |
 | 45 | What If You Had to Blow Up All the Balloons | 16.2 s | Extra Life |
+| 46 | What If You Had to Find the End of the Tape | 14.9 s | Sneak Mode |
+| 47 | What If Your Phone Fell on Your Face in Bed | 14.4 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
