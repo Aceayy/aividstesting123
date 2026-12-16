@@ -145,5 +145,7 @@ pip install pillow numpy
 | 93 | What If You Had to Catch a Bus That Was Already Leaving | 15.5 s | Extra Life |
 | 94 | What If the Automatic Door Didn't Open for You | 15.9 s | Sneak Mode |
 | 95 | What If Your Ice Cream Started Melting Down the Cone | 15.5 s | Extra Life |
+| 96 | What If You Stepped in a Puddle with Socks On | 16.8 s | Sneak Mode |
+| 97 | What If You Opened the Fridge Looking for a Snack | 17.9 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
