@@ -139,5 +139,7 @@ pip install pillow numpy
 | 87 | What If You Went to an All You Can Eat Buffet | 16.0 s | Extra Life |
 | 88 | What If You Dropped Your Phone in the Car Seat Gap | 17.0 s | Sneak Mode |
 | 89 | What If a Fly Got Into Your Room | 15.0 s | Extra Life |
+| 90 | What If You Had to Open a Toy in Plastic Packaging | 15.1 s | Sneak Mode |
+| 91 | What If You Waited in Line for the Best Ride | 18.4 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
