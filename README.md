@@ -103,5 +103,7 @@ pip install pillow numpy
 | 51 | What If You Got a Paper Cut | 10.6 s | Extra Life |
 | 52 | What If You Ate a Huge Lunch Before Math Class | 14.4 s | Sneak Mode |
 | 53 | What If You Opened a Present in Front of Everyone | 15.0 s | Extra Life |
+| 54 | What If You Had to Carry a Full Glass of Water | 14.9 s | Sneak Mode |
+| 55 | What If Your Sneeze Disappeared | 14.8 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
