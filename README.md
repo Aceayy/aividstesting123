@@ -67,5 +67,7 @@ pip install pillow numpy
 | 15 | What If You Snuck a Snack at 2 AM | 15.9 s | Sneak Mode |
 | 16 | What If You Took a Group Photo with Friends | 15.8 s | Extra Life |
 | 17 | What If You Said I Know a Shortcut | 13.0 s | Extra Life |
+| 18 | What If You Tried to Open a Pickle Jar | 14.5 s | Extra Life |
+| 19 | What If You Said You Too to the Waiter | 15.3 s | Sneak Mode |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
