@@ -123,5 +123,7 @@ pip install pillow numpy
 | 71 | What If You Had to Spell a Word Out Loud in Class | 15.4 s | Extra Life |
 | 72 | What If Your Nose Itched While Your Hands Were Full | 14.3 s | Sneak Mode |
 | 73 | What If a Song Got Stuck in Your Head | 13.7 s | Extra Life |
+| 74 | What If You Called Your Teacher Mom | 11.6 s | Sneak Mode |
+| 75 | What If You Thought There Was One More Stair | 13.2 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
