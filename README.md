@@ -172,3 +172,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 113 | What If a Little Kid Pressed Every Button in the Elevator | 17.5 s | Extra Life |
 | 114 | What If Your Umbrella Flipped Inside Out | 17.5 s | Sneak Mode |
 | 115 | What If You Spilled Juice on Your Shirt on Picture Day | 19.5 s | Extra Life |
+| 116 | What If Your Friends Said the Pool Was Warm | 16.4 s | Sneak Mode |
