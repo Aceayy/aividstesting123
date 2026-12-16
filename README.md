@@ -111,5 +111,7 @@ pip install pillow numpy
 | 59 | What If Your Shoelace Came Untied in a Race | 13.7 s | Extra Life |
 | 60 | What If You Lost the TV Remote | 12.5 s | Sneak Mode |
 | 61 | What If the Ketchup Wouldn't Come Out | 12.7 s | Extra Life |
+| 62 | What If Your Foot Fell Asleep | 13.0 s | Sneak Mode |
+| 63 | What If the Vending Machine Ate Your Money | 12.3 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
