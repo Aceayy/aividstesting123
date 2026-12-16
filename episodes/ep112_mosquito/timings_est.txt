@@ -1,0 +1,15 @@
+ESTIMATED (no voice yet)
+What if a mosquito got in your room at night? 0.10-2.80
+You turn off the light. 3.30-4.65
+You hear a buzz by your ear. 4.85-6.74
+You turn on the light. 6.94-8.29
+Nothing. 8.49-8.76
+Light off. 8.96-9.50
+Buzz. 9.70-9.97
+You wait in the dark with a shoe. 10.17-12.33
+Light on. 12.53-13.07
+It's sitting on your forehead. 13.27-14.62
+You swing. 14.82-15.36
+You hit yourself. 15.56-16.37
+The mosquito flies away full. 16.57-17.92
+dur 18.12

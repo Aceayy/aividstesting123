@@ -163,3 +163,9 @@ pip install pillow numpy
 | 111 | What If Your Birthday Candles Wouldn't Go Out | 14.4 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
+
+## Voice pending (in `no_voice/<ep>/`: video only, music-only mp4, music, script; see no_voice/README.md)
+
+| # | episode | length (est.) | music |
+|---|---|---|---|
+| 112 | What If a Mosquito Got in Your Room at Night | 16.8 s | Sneak Mode |
