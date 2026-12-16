@@ -65,5 +65,7 @@ pip install pillow numpy
 | 13 | What If You Waved Back at Someone | 14.3 s | Sneak Mode |
 | 14 | What If Your Best Friend Was Absent for Find a Partner | 16.2 s | Sneak Mode |
 | 15 | What If You Snuck a Snack at 2 AM | 15.9 s | Sneak Mode |
+| 16 | What If You Took a Group Photo with Friends | 15.8 s | Extra Life |
+| 17 | What If You Said I Know a Shortcut | 13.0 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
