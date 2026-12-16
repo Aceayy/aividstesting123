@@ -178,3 +178,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 119 | What If You Asked for Just a Little Off the Top | 16.8 s | Extra Life |
 | 120 | What If You Had to Use the Bathroom in the Middle of a Movie | 18.7 s | Sneak Mode |
 | 121 | What If Your Bubble Gum Bubble Got Way Too Big | 16.5 s | Extra Life |
+| 122 | What If You Forgot to Mute in Online Class | 16.9 s | Sneak Mode |
