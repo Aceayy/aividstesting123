@@ -1,0 +1,15 @@
+ESTIMATED (no voice yet)
+What if you pushed a door that said pull? 0.10-2.53
+You walk up to the store. 3.03-4.65
+People are watching. 4.85-5.66
+You push. 5.86-6.40
+It doesn't move. 6.60-7.41
+You push harder. 7.61-8.42
+Nothing. 8.62-8.89
+You read the sign. 9.09-10.17
+Pull. 10.37-10.64
+So you pull. 10.84-11.65
+It's locked. 11.85-12.39
+The store opens at nine. 12.59-13.94
+It's eight fifty nine. 14.14-15.22
+dur 15.42

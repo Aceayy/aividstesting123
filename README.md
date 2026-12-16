@@ -192,3 +192,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 133 | What If You Had to Wake Your Dad Up from His Nap | 16.8 s | Extra Life |
 | 134 | What If You Got a Splinter and Your Mom Found Out | 16.4 s | Sneak Mode |
 | 135 | What If Your Pencil Kept Breaking in the Sharpener | 14.3 s | Extra Life |
+| 136 | What If You Pushed a Door That Said Pull | 14.4 s | Sneak Mode |
