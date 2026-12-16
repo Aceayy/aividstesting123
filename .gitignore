@@ -3,3 +3,4 @@ __pycache__/
 keys.env
 *.env
 check.jpg
+episodes/*/out/

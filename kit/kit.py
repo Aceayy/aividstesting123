@@ -14,7 +14,7 @@ from pathlib import Path
 import subprocess, sys, os, re, wave
 import numpy as np
 
-HERE = Path(__file__).resolve().parent
+_KIT = Path(__file__).resolve().parent
 K = 2
 FPS = 24
 SPEED = 1.15
@@ -60,10 +60,10 @@ def curve(a, b, c, col=ink, l=5):
     line([tuple((1 - u) ** 2 * x + 2 * u * (1 - u) * y + u * u * z for x, y, z in zip(a, b, c)) for u in [i / 16 for i in range(17)]], col, l)
 
 FONTS = {
-    'arialbd': ['C:/Windows/Fonts/arialbd.ttf', HERE / 'fonts/LiberationSans-Bold.ttf'],
-    'comicbd': ['C:/Windows/Fonts/comicbd.ttf', HERE / 'fonts/ComicNeue-Bold.ttf'],
-    'comicz': ['C:/Windows/Fonts/comicz.ttf', HERE / 'fonts/ComicNeue-BoldItalic.ttf'],
-    'impact': ['C:/Windows/Fonts/impact.ttf', HERE / 'fonts/Anton-Regular.ttf'],
+    'arialbd': ['C:/Windows/Fonts/arialbd.ttf', _KIT / 'fonts/LiberationSans-Bold.ttf'],
+    'comicbd': ['C:/Windows/Fonts/comicbd.ttf', _KIT / 'fonts/ComicNeue-Bold.ttf'],
+    'comicz': ['C:/Windows/Fonts/comicz.ttf', _KIT / 'fonts/ComicNeue-BoldItalic.ttf'],
+    'impact': ['C:/Windows/Fonts/impact.ttf', _KIT / 'fonts/Anton-Regular.ttf'],
 }
 @lru_cache(800)
 def font(f, n):
