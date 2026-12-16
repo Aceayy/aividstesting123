@@ -177,3 +177,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 118 | What If Every Step You Took Made the Floor Creak | 16.8 s | Sneak Mode |
 | 119 | What If You Asked for Just a Little Off the Top | 16.8 s | Extra Life |
 | 120 | What If You Had to Use the Bathroom in the Middle of a Movie | 18.7 s | Sneak Mode |
+| 121 | What If Your Bubble Gum Bubble Got Way Too Big | 16.5 s | Extra Life |
