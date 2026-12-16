@@ -159,5 +159,7 @@ pip install pillow numpy
 | 107 | What If You Showed the Class a Magic Trick | 17.3 s | Extra Life |
 | 108 | What If Your Cat Sat on Your Keyboard | 17.3 s | Sneak Mode |
 | 109 | What If You Tried to Stop the Microwave Before It Beeps | 16.9 s | Extra Life |
+| 110 | What If You Pretended to Be Asleep to Get Carried Inside | 18.5 s | Sneak Mode |
+| 111 | What If Your Birthday Candles Wouldn't Go Out | 14.4 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
