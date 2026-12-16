@@ -182,3 +182,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 123 | What If You Found Money in Your Old Jeans | 16.4 s | Extra Life |
 | 124 | What If You Tried to Sleep In on a Saturday | 17.0 s | Sneak Mode |
 | 125 | What If You Played the Claw Machine One More Time | 17.3 s | Extra Life |
+| 126 | What If You Walked Off with the Wrong Cart at the Store | 17.8 s | Sneak Mode |
