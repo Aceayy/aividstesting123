@@ -1,0 +1,13 @@
+ESTIMATED (no voice yet)
+What if you got stuck behind slow walkers in the hallway? 0.10-3.07
+The bell is about to ring. 3.57-5.19
+Your class is all the way down the hall. 5.39-7.82
+Three kids are walking side by side. 8.02-9.91
+Super slow. 10.11-10.65
+You try to go left. 10.85-12.20
+They drift left. 12.40-13.21
+You try to go right. 13.41-14.76
+They drift right. 14.96-15.77
+The bell rings. 15.97-16.78
+They all turn into your classroom. 16.98-18.60
+dur 18.8
