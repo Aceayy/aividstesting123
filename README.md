@@ -181,3 +181,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 122 | What If You Forgot to Mute in Online Class | 16.9 s | Sneak Mode |
 | 123 | What If You Found Money in Your Old Jeans | 16.4 s | Extra Life |
 | 124 | What If You Tried to Sleep In on a Saturday | 17.0 s | Sneak Mode |
+| 125 | What If You Played the Claw Machine One More Time | 17.3 s | Extra Life |
