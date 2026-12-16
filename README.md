@@ -131,5 +131,7 @@ pip install pillow numpy
 | 79 | What If Your Straw Kept Floating Up | 13.8 s | Extra Life |
 | 80 | What If Your Alarm Went Off in Class | 15.2 s | Sneak Mode |
 | 81 | What If You Tried to Peel a Sticker Off in One Piece | 16.8 s | Extra Life |
+| 82 | What If You Had to Get the Last Bit of Toothpaste Out | 13.6 s | Sneak Mode |
+| 83 | What If Your Mom Called You by Every Name but Yours | 14.6 s | Extra Life |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
