@@ -170,3 +170,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 |---|---|---|---|
 | 112 | What If a Mosquito Got in Your Room at Night | 16.8 s | Sneak Mode |
 | 113 | What If a Little Kid Pressed Every Button in the Elevator | 17.5 s | Extra Life |
+| 114 | What If Your Umbrella Flipped Inside Out | 17.5 s | Sneak Mode |
