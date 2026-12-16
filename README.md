@@ -89,5 +89,7 @@ pip install pillow numpy
 | 37 | What If You Forgot Why You Walked Into a Room | 14.9 s | Extra Life |
 | 38 | What If You Got Hiccups During a Presentation | 15.7 s | Sneak Mode |
 | 39 | What If You Tried to Cut Your Own Bangs | 14.6 s | Extra Life |
+| 40 | What If You Had to Fold a Fitted Sheet | 14.8 s | Extra Life |
+| 41 | What If Your Little Brother Copied Everything You Said | 16.9 s | Sneak Mode |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
