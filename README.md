@@ -209,3 +209,4 @@ Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `pyt
 | 150 | What If Your Jacket Zipper Got Stuck | 16.3 s | Sneak Mode |
 | 151 | What If You Were the Last One Left in Dodgeball | 15.2 s | Extra Life |
 | 152 | What If Your Loose Tooth Finally Came Out at Lunch | 14.9 s | Sneak Mode |
+| 153 | What If You Tried to Stay Up Until Midnight on New Year's Eve | 13.5 s | Extra Life |
