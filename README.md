@@ -63,5 +63,7 @@ pip install pillow numpy
 | 11 | What If You Said Im Not Even Tired at a Sleepover | 20.9 s | Sneak Mode |
 | 12 | What If Your Mom Said Just One More Thing | 16.5 s | Sneak Mode |
 | 13 | What If You Waved Back at Someone | 14.3 s | Sneak Mode |
+| 14 | What If Your Best Friend Was Absent for Find a Partner | 16.2 s | Sneak Mode |
+| 15 | What If You Snuck a Snack at 2 AM | 15.9 s | Sneak Mode |
 
 Make one: `cd episodes/<ep> && python episode.py test` (contact sheet) then `python episode.py` (full render, about 15-30 s), then `tools/finish.sh <ep>`.
